@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="page-title" data-en="Sixian Hong - Homepage" data-zh="洪思贤 - 个人主页">Sixian Hong - Homepage</title>
+    <link rel="icon" href="images/logo.png">
+    <style>
+        /* 基础全局样式 */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, 'Microsoft YaHei', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px; /* 控制页面最大宽度，提升阅读体验 */
+            margin: 0 auto;
+            padding: 30px 20px;
+            background-color: #f6f9fc;
+        }
+
+        /* 标题样式 */
+        h1 {
+            color: #1a4f7a;
+            margin-bottom: 5px;
+            font-size: 2.2em;
+        }
+        h2 {
+            color: #1a4f7a;
+            border-bottom: 2px solid #d9e6f1;
+            padding-bottom: 8px;
+            margin-top: 40px;
+            font-size: 1.5em;
+        }
+
+        /* 头部布局：文字与图片并排 */
+        .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            margin-bottom: 40px;
+            flex-wrap: wrap-reverse;
+        }
+        .header-text {
+            flex: 1;
+            min-width: 300px;
+        }
+        .quote {
+            font-style: italic;
+            color: #5b7a93;
+            font-size: 1.1em;
+            margin-top: 0;
+            padding-left: 10px;
+            border-left: 3px solid #2681bb;
+        }
+        .profile-img {
+            max-width: 280px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        /* 新闻滚动框样式 */
+        .news-box {
+            max-height: 350px;
+            overflow-y: auto;
+            background-color: #ffffff;
+            border: 1px solid #d6e3ee;
+            border-radius: 6px;
+            padding: 15px 20px;
+            box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
+        }
+        .news-box ul,
+        .news-box ol {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        /* 列表与链接样式 */
+        ul, ol {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        li.gap-item {
+            margin-top: 26px;
+        }
+        a {
+            color: #2681bb;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+        a:hover {
+            color: #1a5f8f;
+            text-decoration: underline;
+        }
+        b {
+            color: #222;
+        }
+
+        /* 语言切换按钮 */
+        .lang-toggle {
+            position: fixed;
+            top: 15px;
+            right: 15px;
+            z-index: 1000;
+            display: inline-flex;
+            gap: 4px;
+            background: #ffffff;
+            border: 1px solid #d6e3ee;
+            border-radius: 22px;
+            padding: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .lang-toggle button {
+            border: none;
+            background: transparent;
+            padding: 5px 14px;
+            border-radius: 18px;
+            cursor: pointer;
+            font-size: 0.9em;
+            color: #555;
+            transition: all 0.2s ease;
+            font-family: inherit;
+        }
+        .lang-toggle button:hover {
+            color: #2681bb;
+        }
+        .lang-toggle button.active {
+            background: #2681bb;
+            color: #ffffff;
+        }
+
+        /* 学校标识 */
+        .school-logo {
+            margin-bottom: 25px;
+        }
+        .school-logo img {
+            width: 560px;
+            max-width: calc(100% - 150px);
+            height: auto;
+            display: block;
+        }
+
+        /* 双语显示规则 */
+        body.lang-zh .en { display: none; }
+        body.lang-en .zh { display: none; }
+
+        /* 响应式设计：手机端适配 */
+        @media (max-width: 600px) {
+            .header-container {
+                flex-direction: column-reverse;
+            }
+            .profile-img {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body class="lang-en">
+
+    <!-- 语言切换 -->
+    <div class="lang-toggle" role="group" aria-label="Language switch / 语言切换">
+        <button type="button" data-lang="zh">中文</button>
+        <button type="button" data-lang="en">English</button>
+    </div>
+
+    <div class="school-logo">
+        <a href="https://www.njtech.edu.cn/" target="_blank"><img src="images/njtech_logo.png" alt="Nanjing Tech University"></a>
+    </div>
+
+    <div class="header-container">
+        <div class="header-text">
+            <h1>
+                <span class="en">Welcome to Sixian Hong's Homepage!</span>
+                <span class="zh">欢迎来到洪思贤的个人主页！</span>
+            </h1>
+            <p class="quote">
+                <span class="en">"No road is longer than our feet, no mountain is higher than ourselves."</span>
+                <span class="zh">"没有比脚更长的路，没有比人更高的山。"</span>
+            </p>
+        </div>
+        <div>
+            <img class="profile-img" border="0" src="images/profile.jpg" alt="Sixian Hong">
+        </div>
+    </div>
+
+    <h2><span class="en">Research Interests</span><span class="zh">研究方向</span></h2>
+    <p>
+        <span class="en">Autonomous vehicles, intelligent transportation, deep reinforcement learning, and time series forecasting.</span>
+        <span class="zh">自动驾驶车辆、智能交通、深度强化学习以及时序预测。</span>
+    </p>
+
+    <h2><span class="en">Education</span><span class="zh">教育背景</span></h2>
+    <ul>
+        <li>
+            <span class="en"><b>Bachelor of Engineering</b> in Artificial Intelligence, Nanjing Tech University, Nanjing, China, Sep. 2024 - Present</span>
+            <span class="zh"><b>学士</b>（人工智能），南京工业大学，2024.9至今</span>
+        </li>
+    </ul>
+
+    <h2><span class="en">Research Experience</span><span class="zh">科研经历</span></h2>
+    <ul>
+        <li>
+            <span class="en"><b>Undergraduate Research Assistant</b>, Research Group of <a href="https://shaopanguo.github.io/" target="_blank">Assoc. Prof. Shaopan Guo</a>, Nanjing Tech University, Jun. 2025 - Present</span>
+            <span class="zh"><b>本科科研助理</b>，<a href="https://shaopanguo.github.io/" target="_blank">郭少攀副教授</a>课题组，南京工业大学，2025年6月至今</span>
+        </li>
+        <li>
+            <span class="en"><b>Undergraduate Member</b>, VISTLab, Nanjing Tech University, Jun. 2025 - Present</span>
+            <span class="zh"><b>本科生成员</b>，VISTLab，南京工业大学，2025年6月至今</span>
+        </li>
+    </ul>
+
+    <h2><span class="en">Academic Activities</span><span class="zh">学术活动</span></h2>
+    <ul>
+        <li>
+            <span class="en"><b>Student Associate Member</b>, Chinese Association of Automation (CAA)</span>
+            <span class="zh"><b>学生预备会员</b>，中国自动化学会</span>
+        </li>
+    </ul>
+
+    <h2><span class="en">Projects</span><span class="zh">项目</span></h2>
+    <ul>
+        <li>
+            <span class="en"><b>"YuPao ZhiCe"</b>, National College Students' Innovation and Entrepreneurship Training Program (National Level), Principal Investigator</span>
+            <span class="zh"><b>"驭跑智策"</b>，国家级大学生创新创业训练计划，项目负责人</span>
+        </li>
+    </ul>
+
+    <h2><span class="en">Honors and Awards</span><span class="zh">荣誉与奖励</span></h2>
+    <div class="news-box">
+        <ul>
+            <li>
+                <span class="en"><b>The 7th Global Campus Artificial Intelligence Algorithm Elite Competition (Algorithm Challenge)</b>, National Second Prize, Provincial Second Prize, Excellence Award</span>
+                <span class="zh"><b>第七届全球校园人工智能算法精英大赛算法挑战赛</b>，国家级二等奖、省级二等奖、优胜奖</span>
+            </li>
+            <li>
+                <span class="en"><b>The 4th National College Domestic Software Application and Design Innovation Competition</b>, National Second Prize, Provincial First Prize</span>
+                <span class="zh"><b>第四届全国高校国产软件应用与设计创新大赛</b>，国家级二等奖、省级一等奖</span>
+            </li>
+            <li>
+                <span class="en"><b>China Robotics and Artificial Intelligence Competition</b>, National Second Prize, Provincial Second Prize</span>
+                <span class="zh"><b>中国机器人与人工智能大赛</b>，国家级二等奖、省级二等奖</span>
+            </li>
+            <li>
+                <span class="en"><b>2025 China Robot Competition and RoboCup China Open</b>, National Third Prize, Provincial Second Prize</span>
+                <span class="zh"><b>2025中国机器人大赛暨RoboCup机器人世界杯中国赛</b>，国家级三等奖、省级二等奖</span>
+            </li>
+            <li>
+                <span class="en"><b>Jiangsu Province College Students Computer Design Competition</b>, National Third Prize, Provincial Second Prize</span>
+                <span class="zh"><b>江苏省大学生计算机设计大赛</b>，国家级三等奖、省级二等奖</span>
+            </li>
+            <li>
+                <span class="en"><b>2026 Mathematical Contest in Modeling (MCM)</b>, Honorable Mention</span>
+                <span class="zh"><b>2026美国大学生数学建模竞赛（MCM）</b>，二等奖（Honorable Mention）</span>
+            </li>
+            <li class="gap-item">
+                <span class="en"><b>Kaggle: The Pokémon Company - PTCG AI Battle Challenge Simulation</b>, Bronze Medal</span>
+                <span class="zh"><b>Kaggle：The Pokémon Company - PTCG AI Battle Challenge Simulation</b>，铜牌</span>
+            </li>
+            <li>
+                <span class="en"><b>Kaggle: Kaggriculture</b>, Bronze Medal</span>
+                <span class="zh"><b>Kaggle：Kaggriculture</b>，铜牌</span>
+            </li>
+        </ul>
+    </div>
+
+
+    <script>
+        function setLanguage(lang) {
+            document.body.classList.remove('lang-en', 'lang-zh');
+            document.body.classList.add('lang-' + lang);
+            document.documentElement.lang = (lang === 'zh') ? 'zh-CN' : 'en';
+            var title = document.getElementById('page-title');
+            if (title) {
+                title.textContent = lang === 'zh' ? title.getAttribute('data-zh') : title.getAttribute('data-en');
+            }
+            var btns = document.querySelectorAll('.lang-toggle button');
+            for (var i = 0; i < btns.length; i++) {
+                btns[i].classList.toggle('active', btns[i].getAttribute('data-lang') === lang);
+            }
+            try { localStorage.setItem('homepage-lang', lang); } catch (e) {}
+        }
+
+        (function init() {
+            var saved = null;
+            try { saved = localStorage.getItem('homepage-lang'); } catch (e) {}
+            var lang = (saved === 'zh' || saved === 'en') ? saved : 'en';
+            setLanguage(lang);
+        })();
+
+        (function bindToggle() {
+            var btns = document.querySelectorAll('.lang-toggle button');
+            for (var i = 0; i < btns.length; i++) {
+                (function (btn) {
+                    btn.addEventListener('click', function () {
+                        setLanguage(btn.getAttribute('data-lang'));
+                    });
+                })(btns[i]);
+            }
+        })();
+    </script>
+
+</body>
+</html>
