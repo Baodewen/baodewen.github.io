@@ -15,7 +15,7 @@
             max-width: 900px; /* 控制页面最大宽度，提升阅读体验 */
             margin: 0 auto;
             padding: 30px 20px;
-            background-color: #f6f9fc;
+            background-color: #fcfbf8;
         }
 
         /* 标题样式 */
@@ -26,7 +26,7 @@
         }
         h2 {
             color: #1a4f7a;
-            border-bottom: 2px solid #d9e6f1;
+            border-bottom: 2px solid #ebe8e2;
             padding-bottom: 8px;
             margin-top: 40px;
             font-size: 1.5em;
@@ -45,10 +45,36 @@
             flex: 1;
             min-width: 300px;
         }
+        .links {
+            margin-top: 18px;
+            font-size: 1em;
+        }
+        .links a {
+            display: inline-block;
+            padding: 3px 14px;
+            border: 1px solid #2681bb;
+            border-radius: 16px;
+        }
+        .links a:hover {
+            background: #2681bb;
+            color: #ffffff;
+            text-decoration: none;
+        }
+        .links .sep {
+            display: none;
+        }
+        .quote-author {
+            display: block;
+            margin-top: 4px;
+            font-size: 0.85em;
+            color: #8a8f94;
+        }
         .quote {
+            font-family: Garamond, 'EB Garamond', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, 'Times New Roman', 'KaiTi', 'STKaiti', '楷体', serif;
             font-style: italic;
-            color: #5b7a93;
-            font-size: 1.1em;
+            color: #5b6670;
+            font-size: 1.2em;
+            letter-spacing: 0.2px;
             margin-top: 0;
             padding-left: 10px;
             border-left: 3px solid #2681bb;
@@ -65,7 +91,7 @@
             max-height: 350px;
             overflow-y: auto;
             background-color: #ffffff;
-            border: 1px solid #d6e3ee;
+            border: 1px solid #ebe8e2;
             border-radius: 6px;
             padding: 15px 20px;
             box-shadow: inset 0 2px 4px rgba(0,0,0,0.02);
@@ -108,7 +134,7 @@
             display: inline-flex;
             gap: 4px;
             background: #ffffff;
-            border: 1px solid #d6e3ee;
+            border: 1px solid #ebe8e2;
             border-radius: 22px;
             padding: 4px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.08);
@@ -177,8 +203,13 @@
                 <span class="zh">欢迎来到洪思贤的个人主页！</span>
             </h1>
             <p class="quote">
-                <span class="en">"No road is longer than our feet, no mountain is higher than ourselves."</span>
-                <span class="zh">"没有比脚更长的路，没有比人更高的山。"</span>
+                <span class="en">"No road is longer than our feet, no mountain is higher than ourselves."<span class="quote-author">— Wang Guozhen</span></span>
+                <span class="zh">“没有比脚更长的路，没有比人更高的山。”<span class="quote-author">—— 汪国真</span></span>
+            </p>
+            <p class="links">
+                <a href="https://github.com/Baodewen" target="_blank">GitHub</a>
+                <span class="sep">|</span>
+                <a href="https://github.com/Baodewen?tab=repositories" target="_blank"><span class="en">Repositories</span><span class="zh">代码仓库</span></a>
             </p>
         </div>
         <div>
@@ -191,42 +222,6 @@
         <span class="en">Autonomous vehicles, intelligent transportation, deep reinforcement learning, and time series forecasting.</span>
         <span class="zh">自动驾驶车辆、智能交通、深度强化学习以及时序预测。</span>
     </p>
-
-    <h2><span class="en">Education</span><span class="zh">教育背景</span></h2>
-    <ul>
-        <li>
-            <span class="en"><b>Bachelor of Engineering</b> in Artificial Intelligence, Nanjing Tech University, Nanjing, China, Sep. 2024 - Present</span>
-            <span class="zh"><b>学士</b>（人工智能），南京工业大学，2024.9至今</span>
-        </li>
-    </ul>
-
-    <h2><span class="en">Research Experience</span><span class="zh">科研经历</span></h2>
-    <ul>
-        <li>
-            <span class="en"><b>Undergraduate Research Assistant</b>, Research Group of <a href="https://shaopanguo.github.io/" target="_blank">Assoc. Prof. Shaopan Guo</a>, Nanjing Tech University, Jun. 2025 - Present</span>
-            <span class="zh"><b>本科科研助理</b>，<a href="https://shaopanguo.github.io/" target="_blank">郭少攀副教授</a>课题组，南京工业大学，2025年6月至今</span>
-        </li>
-        <li>
-            <span class="en"><b>Undergraduate Member</b>, VISTLab, Nanjing Tech University, Jun. 2025 - Present</span>
-            <span class="zh"><b>本科生成员</b>，VISTLab，南京工业大学，2025年6月至今</span>
-        </li>
-    </ul>
-
-    <h2><span class="en">Academic Activities</span><span class="zh">学术活动</span></h2>
-    <ul>
-        <li>
-            <span class="en"><b>Student Associate Member</b>, Chinese Association of Automation (CAA)</span>
-            <span class="zh"><b>学生预备会员</b>，中国自动化学会</span>
-        </li>
-    </ul>
-
-    <h2><span class="en">Projects</span><span class="zh">项目</span></h2>
-    <ul>
-        <li>
-            <span class="en"><b>"YuPao ZhiCe"</b>, National College Students' Innovation and Entrepreneurship Training Program (National Level), Principal Investigator</span>
-            <span class="zh"><b>"驭跑智策"</b>，国家级大学生创新创业训练计划，项目负责人</span>
-        </li>
-    </ul>
 
     <h2><span class="en">Honors and Awards</span><span class="zh">荣誉与奖励</span></h2>
     <div class="news-box">
@@ -248,8 +243,8 @@
                 <span class="zh"><b>2025中国机器人大赛暨RoboCup机器人世界杯中国赛</b>，国家级三等奖、省级二等奖</span>
             </li>
             <li>
-                <span class="en"><b>Jiangsu Province College Students Computer Design Competition</b>, National Third Prize, Provincial Second Prize</span>
-                <span class="zh"><b>江苏省大学生计算机设计大赛</b>，国家级三等奖、省级二等奖</span>
+                <span class="en"><b>Chinese Collegiate Computing Competition</b>, National Third Prize, Provincial Second Prize</span>
+                <span class="zh"><b>中国大学生计算机设计大赛</b>，国家级三等奖、省级二等奖</span>
             </li>
             <li>
                 <span class="en"><b>2026 Mathematical Contest in Modeling (MCM)</b>, Honorable Mention</span>
@@ -265,6 +260,51 @@
             </li>
         </ul>
     </div>
+
+    <h2><span class="en">Education</span><span class="zh">教育背景</span></h2>
+    <ul>
+        <li>
+            <span class="en"><b>Bachelor of Engineering</b> in Artificial Intelligence, Nanjing Tech University, Nanjing, China, Sep. 2024 - Present</span>
+            <span class="zh"><b>学士</b>（人工智能），南京工业大学，2024.9至今</span>
+        </li>
+    </ul>
+
+    <h2><span class="en">Research Experience</span><span class="zh">科研经历</span></h2>
+    <ul>
+        <li>
+            <span class="en"><b>Research Assistant</b>, Research Group of <a href="https://shaopanguo.github.io/" target="_blank">Assoc. Prof. Shaopan Guo</a>, Nanjing Tech University, Jun. 2025 - Present</span>
+            <span class="zh"><b>科研助理</b>，<a href="https://shaopanguo.github.io/" target="_blank">郭少攀副教授</a>课题组，南京工业大学，2025年6月至今</span>
+        </li>
+        <li>
+            <span class="en"><b>Member</b>, Vistalab, Nanjing Tech University, Jun. 2025 - Present</span>
+            <span class="zh"><b>成员</b>，Vistalab，南京工业大学，2025年6月至今</span>
+        </li>
+    </ul>
+
+    <h2><span class="en">Academic Activities</span><span class="zh">学术活动</span></h2>
+    <ul>
+        <li>
+            <span class="en"><b>Student Associate Member</b>, Chinese Association of Automation (CAA)</span>
+            <span class="zh"><b>学生预备会员</b>，中国自动化学会</span>
+        </li>
+    </ul>
+
+    <h2><span class="en">Projects</span><span class="zh">项目</span></h2>
+    <ul>
+        <li>
+            <span class="en"><b>"YuPao ZhiCe"</b>, National College Students' Innovation and Entrepreneurship Training Program (National Level), Principal Investigator</span>
+            <span class="zh"><b>"驭跑智策"</b>，国家级大学生创新创业训练计划，项目负责人</span>
+        </li>
+        <li>
+            <span class="en"><b>D* Lite Replanning</b>, visibility-constrained edge-state updates for incremental path repair. [<a href="https://github.com/Baodewen/Visibility-Constrained-Edge-State-D-Lite-Replanning" target="_blank">Code</a>]</span>
+            <span class="zh"><b>D* Lite 增量重规划</b>，基于可见性约束的边状态更新，实现路径的增量修复。[<a href="https://github.com/Baodewen/Visibility-Constrained-Edge-State-D-Lite-Replanning" target="_blank">代码</a>]</span>
+        </li>
+        <li>
+            <span class="en"><b>RL-Modulated PID</b>, PPO-guided PID modulation with explicit safety guards for corridor navigation. [<a href="https://github.com/Baodewen/Safety-Guarded-RL-Modulated-PID-Control" target="_blank">Code</a>]</span>
+            <span class="zh"><b>强化学习调制 PID 控制</b>，用 PPO 在线调节 PID 参数，并加入显式安全保护，用于走廊环境导航。[<a href="https://github.com/Baodewen/Safety-Guarded-RL-Modulated-PID-Control" target="_blank">代码</a>]</span>
+        </li>
+    </ul>
+
 
 
     <script>
